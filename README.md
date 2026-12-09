@@ -31,19 +31,6 @@ As a Geomatics Engineer with an M.Sc. in Applied Geosciences, my work lives at t
   <a href="https://esri.com" target="_blank" rel="noreferrer"> <img src="https://simpleicons.org" alt="arcgispro" width="40" height="40"/> </a>
 </p>
 
----
-<p align="center">
-  <!-- Tarjeta de racha de contribuciones -->
-  <img src="https://demolab.com" alt="Racha de contribuciones de GilThompson" />
-</p>
-
-<p align="center">
-  <!-- Estadísticas generales de GitHub -->
-  <img src="https://vercel.app" alt="Estadísticas de GitHub de GilThompson" />
-  <br/>
-  <!-- Lenguajes más usados -->
-  <img src="https://vercel.app" alt="Lenguajes más usados por GilThompson" />
-</p>
 
 ---
 
