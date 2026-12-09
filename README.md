@@ -9,24 +9,40 @@ As a Geomatics Engineer with an M.Sc. in Applied Geosciences, my work lives at t
 ## 🌐 Official Portfolio & Services
 🚀 Explore my interactive web portfolio and services
 
-[<img src="./intro_github.png" width="100%">](https://gilthompson.github.io/)
+[<img src="./intro_github.png" width="80%">](https://gilthompson.github.io/)
 
 ---
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>  
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<p align="left">
+  <a href="https://blender.org" target="_blank" rel="noreferrer"> <img src="https://blender.org" alt="blender" width="40" height="40"/> </a>
+  <a href="https://w3schools.com" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/> </a>
+  <a href="https://docker.com" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="docker" width="40" height="40"/> </a>
+  <a href="https://tiangolo.com" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="fastapi" width="40" height="40"/> </a>
+  <a href="https://git-scm.com" target="_blank" rel="noreferrer"> <img src="https://vectorlogo.zone" alt="git" width="40" height="40"/> </a>
+  <a href="https://w3.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/> </a>
+  <a href="https://mozilla.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/> </a>
+  <a href="https://linux.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="linux" width="40" height="40"/> </a>
+  <a href="https://mysql.com" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="mysql" width="40" height="40"/> </a>
+  <a href="https://postgresql.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="postgresql" width="40" height="40"/> </a>
+  <a href="https://python.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="python" width="40" height="40"/> </a>
+  <a href="https://qgis.org" target="_blank" rel="noreferrer"> <img src="https://wikimedia.org" alt="qgis" width="40" height="40"/> </a>
+  <a href="https://r-project.org" target="_blank" rel="noreferrer"> <img src="https://githubusercontent.com" alt="r" width="40" height="40"/> </a>
+  <a href="https://sqlite.org" target="_blank" rel="noreferrer"> <img src="https://vectorlogo.zone" alt="sqlite" width="40" height="40"/> </a>
+  <a href="https://esri.com" target="_blank" rel="noreferrer"> <img src="https://simpleicons.org" alt="arcgispro" width="40" height="40"/> </a>
+</p>
 
 ---
 <p align="center">
-  <img src="https://demolab.com" alt="Estadísticas de racha de GilThompson" />
+  <!-- Tarjeta de racha de contribuciones -->
+  <img src="https://demolab.com" alt="Racha de contribuciones de GilThompson" />
+</p>
+
+<p align="center">
+  <!-- Estadísticas generales de GitHub -->
+  <img src="https://vercel.app" alt="Estadísticas de GitHub de GilThompson" />
+  <br/>
+  <!-- Lenguajes más usados -->
+  <img src="https://vercel.app" alt="Lenguajes más usados por GilThompson" />
 </p>
 
 ---
