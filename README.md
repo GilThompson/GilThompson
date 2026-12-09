@@ -9,7 +9,7 @@ As a Geomatics Engineer with an M.Sc. in Applied Geosciences, my work lives at t
 ## 🌐 Official Portfolio & Services
 🚀 Explore my interactive web portfolio and services
 
-[<img src="./intro_github.png" width="80%">](https://gilthompson.github.io/)
+[<img src="./intro_github.png" width="50%">](https://gilthompson.github.io/)
 
 ---
 <h3 align="left">Languages and Tools:</h3>
